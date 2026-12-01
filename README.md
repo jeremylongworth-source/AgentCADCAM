@@ -122,3 +122,9 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md), [AGENTS.md](AGENTS.md), and the [Code o
 ## License
 
 AgentCADCAM is licensed under the [MIT License](LICENSE). Third-party sources and fixture inputs retain their own terms; see the [fixture licensing policy](docs/standards/fixture-licensing-standard.md). The repository license does not grant rights to manufacture or redistribute someone else's design.
+
+## Support development
+
+If AgentCADCAM is useful to you, consider [sponsoring development on GitHub](https://github.com/sponsors/jeremylongworth-source).
+
+Part of the [PMGate ecosystem](https://pmgate.ai/).
