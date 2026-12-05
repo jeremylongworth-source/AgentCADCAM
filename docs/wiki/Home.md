@@ -15,6 +15,14 @@ AgentCADCAM provides reusable review instructions and local validation utilities
 | Develop and validate a change | [Development and validation](Development-and-Validation.md) |
 | Evaluate usefulness on real input | [Pilot evaluation](Pilot-Evaluation.md) |
 
+## Start with the bracket handoff
+
+Try the [synthetic bracket walkthrough](Getting-Started.md#2-inspect-a-fixture) to see why a review can have no blockers in a limited check and still leave geometry equivalence unverified. Use the [workflow guide](Workflow-Guide.md) to find the inputs and limits for the other families.
+
+## Support AgentCADCAM
+
+Help fund more independently reviewed fixture cases, clearer evidence trails, and better coverage of the handoff errors that cost time on the shop floor. [Sponsor AgentCADCAM development](https://github.com/sponsors/jeremylongworth-source) through GitHub Sponsors.
+
 ## Scope and authority
 
 The initial families are CAD/design handoff, three-axis CNC milling, FDM additive manufacturing, and laser cutting. Physical control, autonomous activation, safety-system bypass, certification, and final legal determinations are excluded. A passing check is never permission to manufacture.

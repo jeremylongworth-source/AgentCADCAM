@@ -61,6 +61,8 @@ verification and manufacturing interpretation remain outside this result.
 
 Fixture values are test data, not machining recommendations. Do not replace missing evidence with fixture declarations to make a real job pass.
 
+To turn the output into a useful handoff note, record the artifact and revision, which checks actually ran, and what remains unresolved. In this example, “no blockers in these checks” is different from “the source and derivative are geometrically equivalent.” Keep that open question visible for the human reviewer.
+
 ## 3. Select skills deliberately
 
 Use the [workflow guide](Workflow-Guide.md) to select a manifest in `skillsets/`. Read each referenced `skills/<name>/SKILL.md`, repository instructions, and relevant contracts. Configure your agent host to load those resources using its supported mechanism.

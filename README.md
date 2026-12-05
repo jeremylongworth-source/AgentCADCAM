@@ -1,12 +1,18 @@
 # AgentCADCAM
 
-**Evidence-driven CAD/CAM review for AI agents.**
+![AgentCADCAM banner with a cyan exploded bracket drawing and dimension lines](docs/assets/agentcadcam-banner.jpg)
+
+**Traceable CAD/CAM handoff review for agent builders, designers, and manufacturing reviewers.**
 
 AgentCADCAM helps agents review digital designs and prepare traceable manufacturing handoffs. It combines focused AgentSkills-style instructions, structured job context, deterministic routing, and local file checks across CAD handoff, three-axis CNC milling, FDM additive manufacturing, and laser cutting.
 
 **Review and planning only.** AgentCADCAM does not control equipment or authorize manufacturing. Missing consequential evidence remains a blocker, not a lower confidence score.
 
 [Getting started](docs/wiki/Getting-Started.md) · [Workflow guide](docs/wiki/Workflow-Guide.md) · [GitHub Wiki](https://github.com/jeremylongworth-source/AgentCADCAM/wiki) · [Roadmap](ROADMAP.md) · [Contributing](CONTRIBUTING.md)
+
+## Try one workflow: review a synthetic CAD handoff
+
+Start with the [bracket fixture walkthrough](docs/wiki/Getting-Started.md#2-inspect-a-fixture). It shows how to connect the supplied files to a review result. Look for the artifact identity checks, any limitations, and what a reviewer still needs to verify. The example explicitly leaves geometry equivalence unverified and execution disallowed.
 
 ## Why AgentCADCAM?
 
@@ -123,8 +129,8 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md), [AGENTS.md](AGENTS.md), and the [Code o
 
 AgentCADCAM is licensed under the [MIT License](LICENSE). Third-party sources and fixture inputs retain their own terms; see the [fixture licensing policy](docs/standards/fixture-licensing-standard.md). The repository license does not grant rights to manufacture or redistribute someone else's design.
 
-## Support development
+## Support AgentCADCAM
 
-If AgentCADCAM is useful to you, consider [sponsoring development on GitHub](https://github.com/sponsors/jeremylongworth-source).
+Help fund more independently reviewed fixture cases, clearer evidence trails, and better coverage of the handoff errors that cost time on the shop floor. [Sponsor AgentCADCAM development](https://github.com/sponsors/jeremylongworth-source) through GitHub Sponsors.
 
 Part of the [PMGate ecosystem](https://pmgate.ai/).
