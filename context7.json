@@ -1,0 +1,34 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "PMGate AgentCADCAM",
+  "description": "Evidence-driven CAD/CAM review and traceable manufacturing handoffs using scoped synthetic fixtures.",
+  "branch": "main",
+  "folders": [
+    "docs/wiki"
+  ],
+  "excludeFolders": [
+    "skills",
+    "skillsets",
+    "specializations",
+    "fixtures",
+    "contexts",
+    "tests",
+    "scripts",
+    "docs/evaluation",
+    "docs/development"
+  ],
+  "excludeFiles": [
+    "CHANGELOG.md",
+    "changelog.md",
+    "LICENSE.md",
+    "license.md",
+    "CODE_OF_CONDUCT.md",
+    "_Footer.md",
+    "_Sidebar.md"
+  ],
+  "rules": [
+    "Start with the supplied synthetic bracket walkthrough. An empty blocker list does not verify geometry equivalence or grant manufacturing approval.",
+    "Use for review and planning only. Preserve human approval, scope, units, and artifact identity; never imply execution authority or equipment control.",
+    "Distinguish bounded synthetic validation from public-alpha acceptance, real-input pilot evidence, and production qualification."
+  ]
+}
